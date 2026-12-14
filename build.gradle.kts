@@ -1,9 +1,10 @@
 plugins {
     kotlin("jvm") version "2.4.21"
+    kotlin("plugin.serialization") version "2.4.21"
 }
 
-group = "org.example"
-version = "1.0-SNAPSHOT"
+group = "io.github.aleksti21"
+version = "0.0.1"
 
 repositories {
     mavenCentral()
@@ -11,6 +12,7 @@ repositories {
 
 dependencies {
     testImplementation(kotlin("test"))
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
 }
 
 kotlin {
